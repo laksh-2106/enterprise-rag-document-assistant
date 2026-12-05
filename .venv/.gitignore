@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Vector database
+data/chroma_db/
+
+# Uploaded documents
+data/uploads/
+
+# Database
+*.db
+
+# Testing
+.pytest_cache/
+
+# VS Code
+.vscode/
